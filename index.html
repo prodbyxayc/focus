@@ -189,7 +189,7 @@ body{caret-color:transparent}
           off=Math.max(0,c-h*.86,h*.08-(r.bottom-20))/(h*.3),
           k=Math.min(1,off);
       if(e.closest(".hero")&&scrollY<h*.3)k=1-intro;
-      e.style.filter=k>.02?'blur('+(k*9).toFixed(1)+'px)':'';
+      e.style.webkitTextFillColor=k>.02?'transparent':'';e.style.textShadow=k>.02?'0 0 '+(k*18).toFixed(1)+'px currentColor':'';
       e.style.opacity=(1-k*.5).toFixed(2);
     });
     var t=lens.getBoundingClientRect(),
